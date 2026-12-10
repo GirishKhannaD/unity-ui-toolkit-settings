@@ -1,0 +1,124 @@
+/* Sizes are in reference pixels for a 1080 x 1920 portrait screen.
+   The Panel Settings asset scales everything to the real device. */
+
+.screen {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(16, 20, 28);
+}
+
+.screen .unity-label {
+    color: rgb(230, 234, 240);
+    font-size: 36px;
+}
+
+/* Header */
+
+.header {
+    flex-direction: row;
+    align-items: center;
+    height: 140px;
+    padding-left: 32px;
+    padding-right: 32px;
+    border-bottom-width: 2px;
+    border-bottom-color: rgb(40, 48, 62);
+}
+
+.header__back {
+    width: 160px;
+    height: 96px;
+    font-size: 36px;
+}
+
+.screen .header__title {
+    flex-grow: 1;
+    font-size: 56px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-right: 160px; /* balances the Back button so the title stays centred */
+}
+
+/* Content: one column in portrait, two side by side in landscape.
+   USS has no media queries, so SettingsController adds the .landscape class. */
+
+.content {
+    flex-grow: 1;
+}
+
+.columns {
+    flex-direction: column;
+    padding: 32px;
+}
+
+.column {
+    margin-bottom: 48px;
+}
+
+.landscape .columns {
+    flex-direction: row;
+}
+
+.landscape .column {
+    flex-grow: 1;
+    flex-basis: 0;
+    margin-right: 48px;
+}
+
+.screen .section-title {
+    font-size: 44px;
+    -unity-font-style: bold;
+    color: rgb(120, 200, 255);
+    margin-bottom: 24px;
+}
+
+/* Setting rows: large touch targets for phones */
+
+.setting {
+    min-height: 112px;
+    margin-bottom: 16px;
+    align-items: center;
+}
+
+.screen .setting .unity-base-field__label {
+    min-width: 220px;
+    font-size: 36px;
+    margin-right: 24px;
+}
+
+.setting .unity-base-slider__dragger {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.setting .unity-base-slider__input {
+    flex-grow: 1;
+}
+
+.setting .unity-toggle__checkmark {
+    width: 56px;
+    height: 56px;
+}
+
+.setting .unity-base-popup-field__input {
+    min-height: 80px;
+    font-size: 36px;
+    flex-grow: 1;
+}
+
+/* Buttons */
+
+.button {
+    height: 104px;
+    margin-top: 24px;
+    font-size: 36px;
+    border-radius: 12px;
+}
+
+.button--secondary {
+    background-color: rgb(40, 48, 62);
+    color: rgb(230, 234, 240);
+}

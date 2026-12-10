@@ -1,0 +1,25 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/SettingsScreen.uss?fileID=7433441132597879392&amp;guid=9add063998b0c0f46b9140e20a5129d9&amp;type=3#SettingsScreen"/>
+    <ui:VisualElement name="screen" class="screen">
+        <ui:VisualElement name="header" class="header">
+            <ui:Button name="back-button" text="Back" class="header__back"/>
+            <ui:Label text="Settings" class="header__title"/>
+        </ui:VisualElement>
+        <ui:ScrollView name="content" mode="Vertical" class="content">
+            <ui:VisualElement name="columns" class="columns">
+                <ui:VisualElement class="column">
+                    <ui:Label text="Audio" class="section-title"/>
+                    <ui:Slider name="master-slider" label="Master" low-value="0" high-value="1" value="1" class="setting"/>
+                    <ui:Slider name="music-slider" label="Music" low-value="0" high-value="1" value="0.8" class="setting"/>
+                    <ui:Slider name="sfx-slider" label="Sound effects" low-value="0" high-value="1" value="0.8" class="setting"/>
+                </ui:VisualElement>
+                <ui:VisualElement class="column">
+                    <ui:Label text="Game" class="section-title"/>
+                    <ui:Toggle name="vibration-toggle" label="Vibration" value="true" class="setting"/>
+                    <ui:DropdownField name="quality-dropdown" label="Quality" class="setting"/>
+                    <ui:Button name="reset-button" text="Reset to defaults" class="button button--secondary"/>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>
