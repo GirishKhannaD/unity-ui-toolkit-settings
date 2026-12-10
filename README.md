@@ -23,10 +23,12 @@ Tested in Unity's Device Simulator.
 
 ## Structure
 
+```
 Assets/UI/SettingsScreen.uxml        Layout (structure)
 Assets/UI/SettingsScreen.uss         Styles, including the .landscape rules
 Assets/Scripts/SettingsData.cs       Settings values and saving
 Assets/Scripts/SettingsController.cs Binds the UI, handles orientation and safe area
+```
 
 ## Known issues
 
